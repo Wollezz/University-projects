@@ -1,0 +1,12 @@
+[submodule "Bachelor/Analysis and simulations of aerospace systems/Code base/ASSA1"]
+	path = Bachelor/Analysis and simulations of aerospace systems/Code base/ASSA1
+	url = https://github.com/Wollezz/ASSA.git
+[submodule "Bachelor/Analysis and simulations of aerospace systems/Code base/ASSA2"]
+	path = Bachelor/Analysis and simulations of aerospace systems/Code base/ASSA2
+	url = https://github.com/redael1304-alt/ASSA2.git
+[submodule "Bachelor/Rocket propulsion Lab/Code base"]
+	path = Bachelor/Rocket propulsion Lab/Code base
+	url = https://github.com/rabbarbaro/Laboratorio-di-Propulsione-Aerospaziale.git
+[submodule "Bachelor/Senile statistics project/Code base"]
+	path = Bachelor/Senile statistics project/Code base
+	url = https://github.com/Wollezz/SENILE.git
